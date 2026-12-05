@@ -1,6 +1,8 @@
 # MCP连接器：DeepSeek Harness 的专业数据源市场
 
-
+> **本地分叉说明**：本仓库基于 `dsh-mcp-connector@0.2.125`，新增「内网明文 HTTP MCP 服务的
+> OAuth 支持」（仅在连接显式设置 `allowInsecurePrivateNetwork: true` 时放行私网 IP 字面量）。
+> 改动文件与验证方式见 [PATCH-NOTES.md](./PATCH-NOTES.md)，可执行 `verify-patch.mjs` 自检。
 
 > DeepSeek Harness 的 MCP 数据市场：汇聚各类垂直领域数据厂商与开放数据源，通过超百个 MCP连接器接入 MCP Server，统一授权、查找工具与连接排障。
 

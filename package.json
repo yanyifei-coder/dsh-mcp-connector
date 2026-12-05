@@ -1,7 +1,7 @@
 {
   "name": "dsh-mcp-connector",
-  "version": "0.2.125",
-  "description": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio.",
+  "version": "0.2.126-local.1",
+  "description": "MCP Connector for DeepSeek Harness (local fork): same data marketplace and OAuth/API-key/HTTP/stdio connections, plus opt-in support for plaintext HTTP MCP servers on a private LAN (192.168.x.x) when the connection explicitly sets allowInsecurePrivateNetwork.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -160,11 +160,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/duhu2000/dsh-mcp-connector.git"
+    "url": "git+https://github.com/yanyifei-coder/dsh-mcp-connector.git"
   },
-  "homepage": "https://github.com/duhu2000/dsh-mcp-connector#readme",
+  "homepage": "https://github.com/yanyifei-coder/dsh-mcp-connector#readme",
   "bugs": {
-    "url": "https://github.com/duhu2000/dsh-mcp-connector/issues"
+    "url": "https://github.com/yanyifei-coder/dsh-mcp-connector/issues"
+  },
+  "mirror": {
+    "provider": "gitee",
+    "url": "https://gitee.com/yanyifei_wz/dsh-mcp-connector"
   },
   "dsh": {
     "bundle": {
